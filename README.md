@@ -2,7 +2,7 @@
 
 I'm [**Soumik**](https://www.linkedin.com/in/soumikguharoy/), a developer from Kolkata who likes making software that takes a chore off someone's plate.
 
-These days I'm an application development intern at **mjunction** (a Tata Steel and SAIL venture). I'm building an AI sales agent that helps people find tenders, and my favourite part is teaching it to read only what it needs. Less noise in, lower bills out. I also work on the screens and APIs that help businesses understand where their money goes.
+These days I'm an application development intern at **mjunction** (a Tata Steel and SAIL venture) where I'm building an AI sales agent that helps people find tenders, and my favourite part is teaching it to read only what it needs. Less noise in, lower bills out. I also work on the screens and APIs that help businesses understand where their money goes.
 
 On my own time I've built a platform that helps job seekers see what their resume is missing, and *Escape*, a quiet black-and-white blog for writing without distractions. I have also published a research paper on explainable AI agents that book flights.
 
